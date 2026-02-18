@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihilist Penguin Experience</title>
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- Import Map for Three.js (ES Modules via CDN) -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-text">CARGANDO EL VACÍO...</div>
+        <div class="loader-bar">
+            <div class="loader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- WebGL Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- CSS3D Renderer Container -->
+    <div id="css3d-container"></div>
+
+    <!-- HUD Overlay (filled by JS) -->
+    <div id="hud-overlay"></div>
+
+    <!-- Vignette + Scanlines (CSS effects) -->
+    <div class="vignette"></div>
+    <div class="scanlines"></div>
+
+    <!-- Blackout Overlay (void mode) -->
+    <div class="blackout-overlay" id="blackout-overlay">
+        <div class="blackout-text">Has aceptado el vacío.</div>
+    </div>
+
+    <!-- Main Application Script -->
+    <script type="module" src="src/main.js"></script>
+
+</body>
+</html>
